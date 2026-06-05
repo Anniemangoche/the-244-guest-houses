@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>The 244 Guest Houses | Contact Us</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- Navigation -->
+<nav>
+  <div class="nav-logo">
+    <img class="nav-logo-img" src="gate.png" alt="The 244">
+    <div class="nav-logo-text">THE 244<br><span>GUEST HOUSES</span></div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li><a href="rooms.html">ROOMS</a></li>
+    <li><a href="gallery.html">GALLERY</a></li>
+    <li><a href="reservation.html">BOOK</a></li>
+    <li><a href="testimonials.html">REVIEWS</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html" class="active">CONTACT</a></li>
+  </ul>
+  <button class="book-btn" onclick="location.href='reservation.html'">BOOK NOW</button>
+</nav>
+
+<!-- Page Header -->
+<section class="page-header">
+  <h1>Contact Us</h1>
+  <p>We're here to help with any questions</p>
+</section>
+
+<!-- Contact Page -->
+<section class="contact-page">
+  <div class="contact-page-grid">
+    <div class="contact-info-side">
+      <div class="contact-card">
+        <i class="fas fa-map-marker-alt"></i>
+        <h3>Address</h3>
+        <p>244, Nkuyu Road Area 47, Lilongwe, Malawi</p>
+      </div>
+      <div class="contact-card">
+        <i class="fas fa-phone"></i>
+        <h3>Phone / WhatsApp</h3>
+        <p><a href="tel:0888353101">0888 35 31 01</a></p>
+      </div>
+      <div class="contact-card">
+        <i class="fas fa-envelope"></i>
+        <h3>Email</h3>
+        <p><a href="mailto:info@the244guesthouses.com">info@the244guesthouses.com</a></p>
+      </div>
+      <div class="contact-card">
+        <i class="fas fa-clock"></i>
+        <h3>Office Hours</h3>
+        <p>24/7 Guest Support</p>
+      </div>
+      <div class="social-links-contact">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/265888353101"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="contact-form-side">
+      <h2>Send Us a Message</h2>
+      <form id="contactForm" class="contact-form-page">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <input type="tel" placeholder="Phone Number">
+        </div>
+        <div class="form-group">
+          <textarea rows="4" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="submit-contact">SEND MESSAGE →</button>
+        <div id="contactSuccess" class="success-message">Message sent! We'll get back to you soon.</div>
+      </form>
+    </div>
+  </div>
+  <div class="map-container-contact">
+    <iframe src="https://www.google.com/maps?q=-13.950245,33.744093&hl=en&z=16&output=embed" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-about">
+      <h3>The 244 Guest Houses</h3>
+      <p>Peaceful, private self-contained apartments in Lilongwe's Area 47.</p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/265888353101"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact Info</h4>
+      <p>📞 0888 35 31 01</p>
+      <p>✉️ info@the244guesthouses.com</p>
+      <p>📍 244, Nkuyu Road Area 47</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 The 244 Guest Houses. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const msg = document.getElementById('contactSuccess');
+  msg.classList.add('show');
+  this.reset();
+  setTimeout(() => msg.classList.remove('show'), 5000);
+});
+</script>
+</body>
+</html>

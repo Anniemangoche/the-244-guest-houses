@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>The 244 Guest Houses | Frequently Asked Questions</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- Navigation -->
+<nav>
+  <div class="nav-logo">
+    <img class="nav-logo-img" src="gate.png" alt="The 244">
+    <div class="nav-logo-text">THE 244<br><span>GUEST HOUSES</span></div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li><a href="rooms.html">ROOMS</a></li>
+    <li><a href="gallery.html">GALLERY</a></li>
+    <li><a href="reservation.html">BOOK</a></li>
+    <li><a href="testimonials.html">REVIEWS</a></li>
+    <li><a href="faq.html" class="active">FAQ</a></li>
+    <li><a href="contact.html">CONTACT</a></li>
+  </ul>
+  <button class="book-btn" onclick="location.href='reservation.html'">BOOK NOW</button>
+</nav>
+
+<!-- Page Header -->
+<section class="page-header">
+  <h1>Frequently Asked Questions</h1>
+  <p>Everything you need to know about your stay</p>
+</section>
+
+<!-- FAQ Page -->
+<section class="faq-page">
+  <div class="faq-full-grid">
+    <div class="faq-category">
+      <h2>Booking & Payments</h2>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">How do I make a reservation? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer"><p>You can book directly through our website using the booking form, or call us at 0888 35 31 01 to make a reservation.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">What payment methods do you accept? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer"><p>We accept cash, bank transfer, and mobile money payments.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">What is your cancellation policy? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer"><p>Free cancellation is available up to 7 days before check-in. Please contact us for more details.</p></div>
+      </div>
+    </div>
+
+    <div class="faq-category">
+      <h2>Check-in & Check-out</h2>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">What time is check-in and check-out? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer"><p>Check-in is from 2:00 PM and check-out is until 11:00 AM. Early check-in or late check-out may be available upon request.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Can I store my luggage before check-in? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer"><p>Yes, we offer complimentary luggage storage for early arrivals or late departures.</p></div>
+      </div>
+    </div>
+
+    <div class="faq-category">
+      <h2>Amenities & Services</h2>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Is parking available? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer"><p>Yes, free private parking is available on site. No reservation is needed.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Do you offer airport shuttle? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer"><p>Yes, airport shuttle service is available for an additional fee. Please contact us in advance to arrange.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Is Wi-Fi free? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer"><p>Yes, free high-speed Wi-Fi is available in all areas of the property.</p></div>
+      </div>
+    </div>
+
+    <div class="faq-category">
+      <h2>House Rules</h2>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Are pets allowed? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer"><p>Pets are not allowed at this property.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Is smoking allowed? <i class="fas fa-chevron-down"></i></div>
+        <div class="faq-answer"><p>Smoking is not allowed inside the apartments. Designated outdoor smoking areas are available.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-about">
+      <h3>The 244 Guest Houses</h3>
+      <p>Peaceful, private self-contained apartments in Lilongwe's Area 47.</p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/265888353101"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact Info</h4>
+      <p>📞 0888 35 31 01</p>
+      <p>✉️ info@the244guesthouses.com</p>
+      <p>📍 244, Nkuyu Road Area 47</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 The 244 Guest Houses. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+function toggleFaq(element) {
+  element.classList.toggle('active');
+  element.nextElementSibling.classList.toggle('show');
+}
+</script>
+</body>
+</html>
